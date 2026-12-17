@@ -23,7 +23,7 @@ repository               : "hsreekanth15.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.webp"
   name             : "Dr. Sreekanth Harikumar"
   pronouns         : # example: "he/him"  
   bio              : "Postdoc at CAMK PAS · NCN SONATINA PI"
