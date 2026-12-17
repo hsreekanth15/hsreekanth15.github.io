@@ -8,13 +8,13 @@ redirect_from:
 ---
 <p style="text-align:center; margin:0 0 0.3em;">
   <img src="/images/welcome-pencil-loop.svg" alt="Welcome!"
-       style="width:100%; max-width:420px; height:auto;">
+       style="width:100%; max-width:300px; height:auto;">
 </p>
 
 <p style="text-align:center; margin:0 0 0.6em;">
   <img src="/images/gw-pencil.webp"
        alt="Animation of two black holes orbiting and emitting spiral gravitational waves"
-       style="width:100%; max-width:720px; height:auto;">
+       style="width:100%; max-width:400px; height:auto;">
 </p>
 
 I'm a postdoctoral researcher at the **Nicolaus Copernicus Astronomical Center (CAMK), Polish Academy of Sciences**, in Warsaw. I lead an **NCN SONATINA** project named **GWLENS** : Gravitational Wave Lensing Exploration of Non visible Structures, that uses lensed gravitational waves to find structures we can't see: dark matter clumps and dense star clusters lying between us and the source.
