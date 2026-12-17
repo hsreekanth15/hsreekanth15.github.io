@@ -1,12 +1,17 @@
 ---
 permalink: /
-title: "Welcome!"
+title: ""
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
-<p style="text-align:center; margin:0 0 1.5em;">
+<p style="text-align:center; margin:0 0 0.4em;">
+  <img src="/images/welcome-pencil-loop.svg" alt="Welcome!"
+       style="width:100%; max-width:420px; height:auto;">
+</p>
+
+<p style="text-align:center; margin:0 0 1.0em;">
   <img src="/images/gw-pencil.webp"
        alt="Animation of two black holes orbiting and emitting spiral gravitational waves"
        style="width:100%; max-width:720px; height:auto;">
