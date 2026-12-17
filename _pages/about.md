@@ -6,6 +6,11 @@ redirect_from:
   - /about/
   - /about.html
 ---
+<p style="text-align:center; margin:0 0 1.5em;">
+  <img src="/images/gw-pencil.webp"
+       alt="Animation of two black holes orbiting and emitting spiral gravitational waves"
+       style="width:100%; max-width:720px; height:auto;">
+</p>
 
 I'm a postdoctoral researcher at the **Nicolaus Copernicus Astronomical Center (CAMK), Polish Academy of Sciences**, in Warsaw. I lead an **NCN SONATINA** project named **GWLENS** : Gravitational Wave Lensing Exploration of Non visible Structures, that uses lensed gravitational waves to find structures we can't see: dark matter clumps and dense star clusters lying between us and the source.
 
