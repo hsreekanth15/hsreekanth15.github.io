@@ -8,11 +8,11 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "air" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Sreekanth Harikumar"
 title_separator          : "-"
 name                     : &name "Sreekanth"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Astrophysicist working on gravitational-wave lensing at CAMK, Warsaw"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://hsreekanth15.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Dr. Sreekanth Harikumar"
   pronouns         : # example: "he/him"  
-  bio              : "Postdoc"
+  bio              : "Postdoc at CAMK PAS · NCN SONATINA PI"
   location         : "Warsaw, Poland"
   employer         : "Nicolaus Copernicus Astronomical Center"
   uri              : # URL
@@ -36,7 +36,7 @@ author:
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
   googlescholar    : "https://scholar.google.com/citations?user=XFloMjsAAAAJ&hl=en"
-  inspire-hep      : # URL
+  inspire-hep      : "https://inspirehep.net/authors/2023331?ui-citation-summary=true"
   impactstory      : # URL
   orcid            : "https://orcid.org/0000-0002-2653-7282"
   semantic         : # URL
@@ -57,7 +57,7 @@ author:
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
